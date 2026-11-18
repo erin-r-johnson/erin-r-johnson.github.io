@@ -7,6 +7,10 @@ excerpt: >-
 search: true
 ---
 
+1. G. M. Sparrow, R. A. Mayo, E. R. Johnson, *Constrained Crystal
+Structure Prediction.* Cryst. Growth Des. (2026).
+[link](https://doi.org/10.1021/acs.cgd.6c01435)
+
 1. J.-L. Kobti, J. Murphy, A. Dmitrienko, B.-A. Fifield, L. Porter, E. R. Johnson, V. N. Vukotic,
 *Accelerated discovery of Zn(II) therapeutic coordination polymers
 (TCPs) for controlled drug release.* ACS Appl. Mater. Interfaces (2026). 
