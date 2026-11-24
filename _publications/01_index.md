@@ -7,6 +7,10 @@ excerpt: >-
 search: true
 ---
 
+1. C. J. Nickerson, E. R. Johnson, *Crystal Structure Prediction of
+Imidacloprid.* CrystEngComm (2026).
+[link](https://doi.org/10.1039/D6CE00877A)
+
 1. G. M. Sparrow, R. A. Mayo, E. R. Johnson, *Constrained Crystal
 Structure Prediction.* Cryst. Growth Des. (2026).
 [link](https://doi.org/10.1021/acs.cgd.6c01435)
