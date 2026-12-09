@@ -16,17 +16,18 @@ Prof. [Erin R. Johnson](https://erin-r-johnson.github.io/contact/)
 
 Current Group
 
-Chemistry:
-* Adrian Rumson
+Post-Doctoral Fellows:
+* Kyle Bryenton
+
+Graduate Students:
 * Grace Sparrow
 * Laura Rizzo
 * Mike Cotnam (co-supervised with Mark Stradiotto)
 * Kanav Sharma
+
+Undergraduates:
 * Miko Crouse
 
-Physics:
-* Kyle Bryenton
-* Cameron Nickerson
 
 Group Alumni
 
@@ -37,6 +38,8 @@ Post-docs:
 * Alberto Otero-de-la-Roza (PDF, 2011-2013)
 
 Graduate students:
+* Cameron Nickerson (PhD, 2026)
+* Adrian Rumson (PhD, 2026)
 * Mohammad Rafiee Diznab (PhD, 2026, co-supervised with Jesse Maassen)
 * Kyle Bryenton (PhD, 2025)
 * Alex Mayo (PhD, 2023)
