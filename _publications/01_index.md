@@ -7,18 +7,23 @@ excerpt: >-
 search: true
 ---
 
+1. M. Rafiee Diznab, E. R. Johnson, J. Maassen, *Quantum transport and
+injection pathways in electrene-contacted monolayer transition metal
+dichalcogenides.* Phys. Rev. B **114**, 365416 (2026).
+[link](https://doi.org/10.1103/jbwc-xsxq)
+
 1. C. J. Nickerson, E. R. Johnson, *Crystal Structure Prediction of
-Imidacloprid.* CrystEngComm (2026).
+Imidacloprid.* CrystEngComm **28**, 7136–7144 (2026).
 [link](https://doi.org/10.1039/D6CE00877A)
 
 1. G. M. Sparrow, R. A. Mayo, E. R. Johnson, *Constrained Crystal
-Structure Prediction.* Cryst. Growth Des. (2026).
+Structure Prediction.* Cryst. Growth Des. **26**, 9931–9940 (2026).
 [link](https://doi.org/10.1021/acs.cgd.6c01435)
 
 1. J.-L. Kobti, J. Murphy, A. Dmitrienko, B.-A. Fifield, L. Porter, E. R. Johnson, V. N. Vukotic,
 *Accelerated discovery of Zn(II) therapeutic coordination polymers
-(TCPs) for controlled drug release.* ACS Appl. Mater. Interfaces (2026). 
-[link](https://doi.org/10.1021/acsami.6c16421)
+(TCPs) for controlled drug release.* ACS Appl. Mater. Interfaces 
+**18**, 64971–64982 (2026). [link](https://doi.org/10.1021/acsami.6c16421)
 
 1. J. van de Streek, E. R. Johnson, *Best practices in `0 K' DFT energy
 calculations on molecular crystal structures.* Acta Cryst. C **82**
